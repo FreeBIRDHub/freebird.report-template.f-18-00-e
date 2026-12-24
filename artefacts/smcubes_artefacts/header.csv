@@ -1,0 +1,58 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_18.00.e.dp_X0010,F_18.00.e.dp,X,0010,Gross carrying amount/Nominal amount,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_X0020,F_18.00.e.dp,X,0020,Performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_X0060,F_18.00.e.dp,X,0060,Non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0340,F_18.00.e.dp,Y,0340,Loan commitments given,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0350,F_18.00.e.dp,Y,0350,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0360,F_18.00.e.dp,Y,0360,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0370,F_18.00.e.dp,Y,0370,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0380,F_18.00.e.dp,Y,0380,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0390,F_18.00.e.dp,Y,0390,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0400,F_18.00.e.dp,Y,0400,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0410,F_18.00.e.dp,Y,0410,Financial guarantees given,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0420,F_18.00.e.dp,Y,0420,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0430,F_18.00.e.dp,Y,0430,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0440,F_18.00.e.dp,Y,0440,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0450,F_18.00.e.dp,Y,0450,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0460,F_18.00.e.dp,Y,0460,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0470,F_18.00.e.dp,Y,0470,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0480,F_18.00.e.dp,Y,0480,Other Commitments given,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0490,F_18.00.e.dp,Y,0490,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0500,F_18.00.e.dp,Y,0500,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0510,F_18.00.e.dp,Y,0510,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0520,F_18.00.e.dp,Y,0520,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0530,F_18.00.e.dp,Y,0530,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0540,F_18.00.e.dp,Y,0540,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e.dp_Y0550,F_18.00.e.dp,Y,0550,OFF-BALANCE SHEET EXPOSURES,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_X0010,F_18.00.e,X,0010,Gross carrying amount/Nominal amount,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_X0020,F_18.00.e,X,0020,Performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_X0056,F_18.00.e,X,0056,Of which: Instruments without significant increase in credit risk since initial recognition (Stage 1),2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_X0057,F_18.00.e,X,0057,Of which: Instruments with significant increase in credit risk since initial recognition but not credit-impaired (Stage 2),2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_X0058,F_18.00.e,X,0058,Of which: purchased or originated credit-impaired financial assets,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_X0060,F_18.00.e,X,0060,Non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_X0109,F_18.00.e,X,0109,Of which: Instruments with significant increase in credit risk since initial recognition but not credit-impaired (Stage 2),2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_X0110,F_18.00.e,X,0110,Of which: defaulted,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_X0121,F_18.00.e,X,0121,Of which: Credit-impaired instruments (Stage 3),2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_X0900,F_18.00.e,X,0900,Of which: purchased or originated credit-impaired financial assets,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0340,F_18.00.e,Y,0340,Loan commitments given,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0350,F_18.00.e,Y,0350,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0360,F_18.00.e,Y,0360,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0370,F_18.00.e,Y,0370,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0380,F_18.00.e,Y,0380,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0390,F_18.00.e,Y,0390,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0400,F_18.00.e,Y,0400,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0410,F_18.00.e,Y,0410,Financial guarantees given,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0420,F_18.00.e,Y,0420,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0430,F_18.00.e,Y,0430,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0440,F_18.00.e,Y,0440,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0450,F_18.00.e,Y,0450,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0460,F_18.00.e,Y,0460,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0470,F_18.00.e,Y,0470,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0480,F_18.00.e,Y,0480,Other Commitments given,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0490,F_18.00.e,Y,0490,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0500,F_18.00.e,Y,0500,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0510,F_18.00.e,Y,0510,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0520,F_18.00.e,Y,0520,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0530,F_18.00.e,Y,0530,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0540,F_18.00.e,Y,0540,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.e_Y0550,F_18.00.e,Y,0550,OFF-BALANCE SHEET EXPOSURES,2026-03-01,9999-12-31
